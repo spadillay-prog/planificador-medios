@@ -1061,7 +1061,7 @@ FORMATOS_MALLS = {
         "tipo": "Mobiliario Peatonal Suelo", "unidad": "caras", "es_wrap": False,
         "contexto": "MUPIS / Tótem peatonal unitario a nivel de piso en pasillo de alto tráfico."
     },
-    "Pantalla Pilar Nivel 3": {
+    "Pantalla Pilar": {
         "base": 1, "c": 0.10, "m": 0.14, "o": 0.18,
         "tipo": "DOOH Mall Pilar Interior", "unidad": "caras", "es_wrap": False,
         "contexto": "Pantalla digital adosada a pilar."
