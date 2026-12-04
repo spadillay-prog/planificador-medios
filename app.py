@@ -146,6 +146,7 @@ METRO_DATA = {
         "Ñuble": {"flujo_mes": 4272180, "alcance_dia": 142406},
         "Pedrero": {"flujo_mes": 2446830, "alcance_dia": 81561},
         "Plaza De Armas": {"flujo_mes": 8058030, "alcance_dia": 268601},
+        "Pudahuel": {"flujo_mes": 1140000, "alcance_dia": 38000},
         "Plaza De Maipu": {"flujo_mes": 4796760, "alcance_dia": 159892},
         "San Joaquin": {"flujo_mes": 2736360, "alcance_dia": 91212},
         "San Pablo": {"flujo_mes": 5112600, "alcance_dia": 170420},
