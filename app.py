@@ -884,6 +884,7 @@ DATA_JERARQUICA = {
                         "Toda la comuna (General)": None,
                         "Exterior Mall Paseo Costanera, frente Plaza de Armas": {"flujo": 85000},
                         "Paseo Talca / Antonio Varas": {"flujo": 70000},
+                        "Av. Presidente Ibáñez / General Holley (Eje Circunvalación / Mall Paseo Paloma)": {"flujo": 62000},
                         "Av. Diego Portales (Costanera frente al Mall)": {"flujo": 80000}
                     }
                 },
